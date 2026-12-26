@@ -1,4 +1,4 @@
-# Hi, I'm Mohammad Javad Pedroud 👋
+# Hi
 
 **Python Developer | Telegram Bot Developer | AI / Deep Learning**
 
@@ -19,15 +19,10 @@ I build and operate Telegram bots and Python automation tools. My live football 
 | [@NarmalooGame_bot](https://t.me/NarmalooGame_bot) | Football-themed Telegram games: daily table, hidden player, bingo, bomb, duel, weekly league | ~1,000 |
 | [@narmaloo_bot](https://t.me/narmaloo_bot) | Fantasy football for the English Premier League and tournaments | ~1,000 |
 
-## What I Can Build for You
 
-- Custom Telegram bots (shops, support/FAQ, games, fantasy/sports, alerts, admin panels)
-- Python automation and API integrations
-- AI-assisted prototypes and AI training/evaluation tasks
 
 ## Contact
 
 - Email: Javdpem@gmail.com
-- LinkedIn: https://www.linkedin.com/in/mohammad-javad-pedroud-315315355
 - GitHub: https://github.com/javadpem
 ----
